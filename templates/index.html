@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анализатор данных</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/chart.umd.min.js') }}"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Анализатор данных</h1>
+            <p class="subtitle">Загрузите Excel или CSV файл для анализа</p>
+        </header>
+
+        <main>
+            <!-- Форма загрузки файла -->
+            <section class="upload-section">
+                <div class="upload-box">
+                    <input type="file" id="fileInput" accept=".xlsx,.xls,.csv,.pdf" style="display: none;">
+                    <label for="fileInput" class="upload-label">
+                        <span class="upload-icon">📁</span>
+                        <span class="upload-text">Выберите файл</span>
+                    </label>
+                    <div id="fileName" class="file-name"></div>
+                </div>
+            </section>
+
+            <!-- Таблица данных -->
+            <section id="dataSection" class="data-section" style="display: none;">
+                <h2>Данные</h2>
+                <div class="table-container">
+                    <table id="dataTable" class="data-table">
+                        <thead id="tableHead"></thead>
+                        <tbody id="tableBody"></tbody>
+                    </table>
+                </div>
+                <div class="table-controls">
+                    <button id="loadMoreBtn" class="btn btn-primary">Показать ещё 100 строк</button>
+                    <span id="rowsInfo" class="rows-info"></span>
+                </div>
+            </section>
+
+            <!-- Аналитика -->
+            <section id="analyticsSection" class="analytics-section" style="display: none;">
+                <h2>Базовая аналитика</h2>
+                <div id="analyticsContent" class="analytics-content"></div>
+            </section>
+
+            <!-- Диаграммы -->
+            <section id="chartsSection" class="charts-section" style="display: none;">
+                <h2>Визуализация</h2>
+                <div class="chart-controls">
+                    <label for="chartSelect">Выберите диаграмму:</label>
+                    <select id="chartSelect" class="chart-select">
+                        <option value="">-- Выберите диаграмму --</option>
+                    </select>
+                </div>
+                <div id="chartsContainer" class="charts-container"></div>
+            </section>
+
+            <!-- Анализ от нейросети -->
+            <section id="aiSection" class="ai-section" style="display: none;">
+                <h2>Анализ от нейросети</h2>
+                <div class="ai-placeholder">
+                    Здесь появится вывод от нейросети
+                </div>
+            </section>
+
+            <!-- Кнопка экспорта PDF -->
+            <section id="exportSection" class="export-section" style="display: none;">
+                <div class="export-container">
+                    <button id="downloadPdfBtn" class="btn btn-primary btn-export">
+                        <span class="export-icon">📥</span>
+                        <span class="export-text">Скачать PDF</span>
+                    </button>
+                    <div id="pdfLoading" class="pdf-loading" style="display: none;">
+                        <span class="loading-spinner">⏳</span>
+                        <span class="loading-text">Генерация PDF...</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+

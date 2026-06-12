@@ -1,0 +1,384 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Заголовок */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #0066cc;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #0066cc;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    color: #666666;
+}
+
+/* Секция загрузки */
+.upload-section {
+    margin-bottom: 40px;
+}
+
+.upload-box {
+    text-align: center;
+    padding: 40px;
+    border: 2px dashed #0066cc;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+    border-color: #0052a3;
+    background-color: #f0f4f8;
+}
+
+.upload-label {
+    display: inline-block;
+    cursor: pointer;
+    padding: 15px 30px;
+    background-color: #0066cc;
+    color: white;
+    border-radius: 5px;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+}
+
+.upload-label:hover {
+    background-color: #0052a3;
+}
+
+.upload-icon {
+    font-size: 1.5em;
+    margin-right: 10px;
+}
+
+.file-name {
+    margin-top: 15px;
+    font-size: 0.95em;
+    color: #666666;
+}
+
+/* Секции данных */
+.data-section,
+.analytics-section,
+.charts-section,
+.ai-section {
+    margin-bottom: 40px;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.data-section h2,
+.analytics-section h2,
+.charts-section h2,
+.ai-section h2 {
+    color: #0066cc;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    border-bottom: 2px solid #0066cc;
+    padding-bottom: 10px;
+}
+
+/* Таблица */
+.table-container {
+    overflow-x: auto;
+    margin-bottom: 20px;
+    max-height: 600px;
+    overflow-y: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95em;
+}
+
+.data-table thead {
+    background-color: #0066cc;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.data-table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    border: 1px solid #0052a3;
+}
+
+.data-table td {
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.data-table tbody tr:hover {
+    background-color: #e8f0f8;
+}
+
+/* Управление таблицей */
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.rows-info {
+    color: #666666;
+    font-size: 0.95em;
+}
+
+/* Кнопки */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.btn-primary {
+    background-color: #0066cc;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0052a3;
+}
+
+.btn-primary:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+/* Аналитика */
+.analytics-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.analytics-card {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    border-left: 4px solid #0066cc;
+}
+
+.analytics-card h3 {
+    color: #0066cc;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.analytics-item {
+    margin-bottom: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.analytics-item:last-child {
+    border-bottom: none;
+}
+
+.analytics-label {
+    font-weight: bold;
+    color: #333333;
+    margin-right: 10px;
+}
+
+.analytics-value {
+    color: #666666;
+}
+
+/* Диаграммы */
+.chart-controls {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.chart-controls label {
+    font-weight: bold;
+    color: #333333;
+}
+
+.chart-select {
+    padding: 8px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    font-size: 1em;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: white;
+    color: #333333;
+    min-width: 250px;
+}
+
+.charts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.chart-wrapper {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+}
+
+.chart-title {
+    text-align: center;
+    color: #0066cc;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.chart-canvas {
+    position: relative;
+    height: 300px;
+}
+
+/* Секция нейросети */
+.ai-placeholder {
+    padding: 60px 40px;
+    background-color: #e0e0e0;
+    color: #666666;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 1.1em;
+    border: 2px dashed #999999;
+}
+
+/* Секция экспорта PDF */
+.export-section {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    text-align: center;
+    padding: 30px;
+}
+
+.export-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-export {
+    padding: 15px 40px;
+    font-size: 1.2em;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-export:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 102, 204, 0.3);
+}
+
+.export-icon {
+    font-size: 1.3em;
+}
+
+.pdf-loading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0066cc;
+    font-size: 1.1em;
+}
+
+.loading-spinner {
+    font-size: 1.5em;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loading-text {
+    font-weight: bold;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    .data-section,
+    .analytics-section,
+    .charts-section,
+    .ai-section {
+        padding: 20px;
+    }
+
+    .charts-container {
+        grid-template-columns: 1fr;
+    }
+
+    .table-controls {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .chart-controls {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+

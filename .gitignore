@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+uploads/
+*.xlsx
+*.xls
+*.csv
+*.json
+.DS_Store
+*.log
+
+
+# Secrets (added by helper-git-rep cleanup)
+.env
+client_secret_*.json
+token_*.json
+service_account*.json
+*.json.credentials
